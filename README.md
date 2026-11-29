@@ -684,3 +684,8 @@
 
 - [devanshbatham](https://github.com/devanshbatham)
 - [e13v3n-0xb](https://github.com/e13v3n-0xb)
+
+
+## Recent curated writeups (2024–2026)
+
+See [writeups-2024-2026.md](writeups-2024-2026.md) — curated from my [h1-disclosed-kg](https://huggingface.co/datasets/Vasu911/h1-disclosed-kg) dataset (50,640 disclosed reports as a knowledge graph).
